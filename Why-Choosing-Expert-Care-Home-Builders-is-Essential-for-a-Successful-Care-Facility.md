@@ -1,16 +1,4 @@
-<div id="share_container" class="uk-width-auto uk-visible@m uk-first-column" style="text-align: justify;">
-<p>&nbsp;</p>
-<p>&nbsp;</p>
-<p>&nbsp;</p>
-<p>&nbsp;</p>
-<p>&nbsp;</p>
-<p>&nbsp;</p>
-<p>&nbsp;</p>
-<p>&nbsp;</p>
-<p>&nbsp;</p>
-<p>&nbsp;</p>
-<p>&nbsp;</p>
-<p data-start="95" data-end="777">In recent years, the demand for professional and thoughtfully designed care facilities has risen significantly. Whether it's for the elderly, individuals with special needs, or those recovering from medical conditions, the quality of care homes directly impacts the well-being of residents. This is where experienced&nbsp;<a href="https://carehomebuilders.co.uk/"><strong>care home builders</strong></a><strong>&nbsp;</strong>play a pivotal role. Constructing a care home is more than just putting up walls&mdash;it requires deep knowledge of safety, accessibility, and compliance with strict healthcare regulations. Engaging experts in&nbsp;care home construction&nbsp;ensures a seamless process from design to completion, resulting in a facility that is both safe and welcoming.</p>
+>In recent years, the demand for professional and thoughtfully designed care facilities has risen significantly. Whether it's for the elderly, individuals with special needs, or those recovering from medical conditions, the quality of care homes directly impacts the well-being of residents. This is where experienced&nbsp;<a href="https://carehomebuilders.co.uk/"><strong>care home builders</strong></a><strong>&nbsp;</strong>play a pivotal role. Constructing a care home is more than just putting up walls&mdash;it requires deep knowledge of safety, accessibility, and compliance with strict healthcare regulations. Engaging experts in&nbsp;care home construction&nbsp;ensures a seamless process from design to completion, resulting in a facility that is both safe and welcoming.</p>
 <p data-start="95" data-end="777">&nbsp;</p>
 <p style="text-align: center;" data-start="95" data-end="777"><img src="http://justpaste.me/upload/20250714/f876-78a9a6cffab7a9a7435fbd26e4d9/imgi_17_care-home-builders-east-midlands2.png" alt="" width="400" /></p>
 <p data-start="95" data-end="777">&nbsp;</p>
